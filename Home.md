@@ -1,1 +1,1 @@
-Welcome to the GreenTechCoin wiki!
+Welcome to the Green Tech Coin wiki!
